@@ -1,0 +1,8 @@
+# Keep Linux scripts and server configs with Unix line endings, even when committed from Windows.
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.yml text eol=lf
+*.conf text eol=lf
+*.inc text eol=lf
+Caddyfile text eol=lf
+Jenkinsfile text eol=lf
